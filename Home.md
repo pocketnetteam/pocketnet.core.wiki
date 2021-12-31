@@ -1,1 +1,1 @@
-Welcome to the pocketnet.core wiki!
+* [Node Release Procedure](https://github.com/pocketnetteam/pocketnet.core/wiki/Node-Release-Procedure)
