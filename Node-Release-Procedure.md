@@ -9,7 +9,7 @@ Four types of testing are covered in the release process to verify the node rele
 
 If results of all four tests are at least not inferior to the prior version, the release passed the tests.
 
-*Release Process**
+**Release Process**
 
 The release process begins after all features and bug fixes targeted for the next release have been tested by the developer, code reviewed via GitHub pull request, and merged into the target branch (currently "0.20").
 is described in the steps below. If any software defects are encountered at any step in the process a new issue should be created on GitHub, and the rest of the team notified. Once the defect is fixed and committed to the release branch the testing of the release should restart to ensure no new issues have been introduce.
