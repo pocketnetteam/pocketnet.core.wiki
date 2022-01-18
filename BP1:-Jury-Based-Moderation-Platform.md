@@ -28,6 +28,8 @@ What we need on the Front End:
 2.	Notifications to Mods 
 3.	A window to vote
 4.	Messages regarding the statuses of your case
+
+
 Where do Moderators come from?
 1/3 ultra high reputation that have been platform for at least 2 years
 1/3 appointed by bloggers, proportional to active followers
