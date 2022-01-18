@@ -31,7 +31,8 @@ What we need on the Front End:
 
 
 Where do Moderators come from?
-1/3 ultra high reputation that have been platform for at least 2 years
-1/3 appointed by bloggers, proportional to active followers
+1/3 SuperTops (rep>1K and more than 1 year on the platform) that have been platform for at least 2 years
+1/3 appointed by bloggers, proportional to active followers (defined by number of followers who commented at least 3 posts in the last 3 months)
 1/3 appointed nodes (addresses) which held PKOIN more than 1 year
+*bloggers and nodes have a way to track what their appontees
 
