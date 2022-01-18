@@ -1,4 +1,4 @@
-We are assuming that there are two levels of high reputation users: Tops and Mods. Tops are easier to achieve, Mods are harder to achieve.
+We are assuming that there are two levels of high reputation users: SuperTops (rep>1K and more than 1 year on the platform) and Mods. Tops are easier to achieve, Mods are harder to achieve.
 
 We create a special transaction called Flag a user. Tops and Mods can flag any user. Flag has to specify one of the following reasons:
 Pornography or Pedophilia
