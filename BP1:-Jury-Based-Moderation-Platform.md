@@ -1,0 +1,35 @@
+We are assuming that there are two levels of high reputation users: Tops and Mods. Tops are easier to achieve, Mods are harder to achieve.
+
+We create a special transaction called Flag a user. Tops and Mods can flag any user. Flag has to specify one of the following reasons:
+Pornography or Pedophilia
+Direct Threat of Violence
+Promotion of illegal narcotics
+Also, a flag contains the specific illegal post of the user.
+When there are more than X flags for user in Y blocks (where at least 90% of flags have to choose the same reason), we use the hash of the previous block to run a lottery on the blockchain. Lottery chooses N mods with public addresses closest to the hash of the previous block. We also set a quorum L<N, where L is enough Mods in the jury to render a decision.
+*Note that for trial users numbers X and N will be significantly lower and they will be banned much quicker.
+Each Mod that is N mods chosen receives a notification about being selected for a jury on the special user. They click on notification and it opens in a special window the illegal post, along with the reason the user was flagged. Mod has two choices Confirm Flag   or No Offense
+If all mods agree on Confirm Flag, the user gets a 4 week ban from posting, all nodes should reject transactions from user.
+After three months, the user can be subject to another jury and if “convicted” the second time, a forever ban is instituted. The ban does not affect the PKOIN in the account, only social network privileges.
+*for trial accounts, the first conviction will ban forever
+If at least one Mod disagrees, then nothing happens and the user is immune from jury for three months.
+If a Mod votes 5 times in a row or 5 times  within 1 month as a single dissenting voice, the Mod loses Mod privileges. *yes, this is controversial, but the rules of Bastyon are very simple and likelihood of being a single dissenting voice of integrity are very low for 5 votes.
+*we an add other rules for Mod who abuses moderation with clever strategies, to prevent such gaming
+What we need on the node:
+1.	A new status Mod (to be discussed below)
+2.	Flag transaction
+3.	Constant accounting of flags to see when a limit has been breached to call a jury
+4.	Algorithm to select mods based on the hash of the previous block (need to consider reorgs)
+5.	Counter to count the number of mods who voted until reaches quorum, then stop
+6.	API to send notifications to mods that they were selected
+7.	Accounting of previous trials and three month immunity or alternatively a four week ban
+8.	Enforcement of list of forever banned accounts
+What we need on the Front End:
+1.	Flag transaction send
+2.	Notifications to Mods 
+3.	A window to vote
+4.	Messages regarding the statuses of your case
+Where do Moderators come from?
+1/3 ultra high reputation that have been platform for at least 2 years
+1/3 appointed by bloggers, proportional to active followers
+1/3 appointed nodes (addresses) which held PKOIN more than 1 year
+
