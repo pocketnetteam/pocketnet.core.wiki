@@ -4,3 +4,5 @@
 
 BIP:
   * [BP1: Jury Based Moderation Platform](https://github.com/pocketnetteam/pocketnet.core/wiki/BP1:-Jury-Based-Moderation-Platform)
+
+ * [BP2: Dynamic Reputation Threshold](https://github.com/pocketnetteam/pocketnet.core/wiki/Dynamic-Reputation-Criteria)
