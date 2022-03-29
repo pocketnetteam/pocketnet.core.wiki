@@ -1,3 +1,16 @@
+Stage 1:
+Create a flag transation wtih 4 types or flags:
+1. Pornography
+2. Pedophilia - any even remotely suggestive images/videos/texts with children or adolescents
+3. Direct threat of violence
+4. Illegal narcotics - any positive or promotion of illegal narcotics
+
+Account is blocked when reputation is -50 or less AND there are more than X complains. For #1 or #2, the number of complaints should be 10 or more, then account is blocked. For #3 should be 50 complaints, for #4 should be 100 complaints.
+
+In Russian:
+
+
+
 We are assuming that there are two levels of high reputation users: SuperTops (rep>1K and more than 1 year on the platform) and Mods. 
 
 Module 1: Flags
