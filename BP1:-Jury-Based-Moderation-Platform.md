@@ -1,4 +1,5 @@
-Stage 1:
+## Stage 1:
+
 Create a flag transation wtih 4 types or flags:
 1. Pornography
 2. Pedophilia - any even remotely suggestive images/videos/texts with children or adolescents
@@ -7,13 +8,11 @@ Create a flag transation wtih 4 types or flags:
 
 Account is blocked when reputation is -50 or less AND there are more than X complains. For #1 or #2, the number of complaints should be 10 or more, then account is blocked. For #3 should be 50 complaints, for #4 should be 100 complaints.
 
-In Russian:
-
-
+## Stage 2:
 
 We are assuming that there are two levels of high reputation users: SuperTops (rep>1K and more than 1 year on the platform) and Mods. 
 
-Module 1: Flags
+### Module 1: Flags
 We create a special transaction called Flag a user. Tops and Mods can flag any user. Flag has to specify one of the following reasons:
 
 Pornography or Pedophilia
@@ -22,7 +21,7 @@ Promotion of illegal narcotics
 
 Also, a flag contains the specific illegal post or comment of the user.
 
-Module 2: Jury
+### Module 2: Jury
 When there are more than X flags for user in Y blocks, we use the hash of the previous block to run a lottery on the blockchain. Lottery chooses N mods with public addresses closest to the hash of the previous block. We also set a quorum L<N, where L is enough Mods in the jury to render a decision.
 *Note that for trial users numbers X and N will be significantly lower and they will be banned much quicker.
 
@@ -52,7 +51,7 @@ What we need on the Front End:
 4.	Messages regarding the statuses of your case
 
 
-Module 3: Appointments
+### Module 3: Appointments
 Where do Moderators come from? Total # of moderators=# of SuperTops * 3 
 1/3 SuperTops (rep>1K and more than 2 years on the platform) 
 1/3 appointed by bloggers, proportional to active followers (defined by number of followers who commented at least 3 posts in the last 3 months)
