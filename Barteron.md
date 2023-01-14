@@ -31,8 +31,10 @@ _*****What I want (list of things): FAVORITE CATEGORIES/Saved Search*****
 TECHNICAL DETAILS
 What is required on the node:
 - What user accepts, list of categories with ability to edit
-- Barteron transactions (Profile rating/reviews will be aggregated from all ads, including archived ones)
--Smart search (INPUT: ad includes offer/accept  OUTPUT: ads that match on 2 or 3 way match)
+- Barteron transactions; Profile rating/reviews will be aggregated from all ads, including archived ones
+
+-Smart search; INPUT: ad includes offer/accept  OUTPUT: ads that match on 2 or 3 way match
+
 - Notification for user that a 2 or 3 way match is found
 
 
