@@ -51,9 +51,8 @@ Details of the mechanics:
 
 TECHNICAL DETAILS:
 Front end has following APIs done:
-- get all active juries for a moderators
-- get all moderators for a given jury
-- get jury info
+- get all active juries for a moderator
+- for each active jury, you will get of a post, comment or a profile that is the subject of the jury
 - get info on current blocks in the system
 
 In Progress:
