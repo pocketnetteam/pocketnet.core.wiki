@@ -3,4 +3,4 @@
 
 ...
 
-* [BIP 100: Changes in emission payments](https://github.com/pocketnetteam/pocketnet.core/wiki/Changes-in-emission-payments)
+* [BIP 100: Changes in emission payments](https://github.com/pocketnetteam/pocketnet.core/wiki/BIP-100:-Changes-in-emission-payments)
