@@ -1,5 +1,5 @@
-* [BIP 1: Jury Based Moderation Platform](https://github.com/pocketnetteam/pocketnet.core/wiki/Node-Software-Release-Process)
-* [BIP 2: Dynamic Reputation Threshold](https://github.com/pocketnetteam/pocketnet.core/wiki/Dynamic-Reputation-Criteria)
+* [BIP 1: Jury Based Moderation Platform](https://github.com/pocketnetteam/pocketnet.core/wiki/BIP-1:-Node-Software-Release-Process)
+* [BIP 2: Dynamic Reputation Threshold](https://github.com/pocketnetteam/pocketnet.core/wiki/BIP-2:-Dynamic-Reputation-Criteria)
 
 ...
 
