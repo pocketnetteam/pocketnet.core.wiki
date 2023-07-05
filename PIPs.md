@@ -5,4 +5,4 @@
 
 * [PIP 100: Changes in emission payments](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-100:-Changes-in-emission-payments)
 * [PIP 101: Correction of incorrect blocking logic](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-101:-Correction-of-incorrect-blocking-logic)
-* [PIP 102: Correction of incorrect complain logic]()
+* [PIP 102: Correction of incorrect complain logic](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-102:-Correction-of-incorrect-complain-logic)
