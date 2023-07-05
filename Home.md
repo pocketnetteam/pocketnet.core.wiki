@@ -2,4 +2,4 @@
 
 * [Automated Testing Overview](https://github.com/pocketnetteam/pocketnet.core/wiki/Automated-Testing-Overview)
 
-* [BIPs](https://github.com/pocketnetteam/pocketnet.core/wiki/BIPs)
+* [PIPs](https://github.com/pocketnetteam/pocketnet.core/wiki/PIPs)
