@@ -9,3 +9,4 @@
 * [PIP 103: Disable ratings (3) for trial users](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-103:-Disable-ratings-(3)-for-trial-users)
 * [PIP 104: Allow unsubscribe unblocking for target deleted account](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-104:-Allow-unsubscribe-unblocking-for-target-deleted-account)
 * [PIP 105: Disable actions (comments, likes, etc.) for accounts that have been blocked by the authors of the "actions"](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-105:-Disable-actions-(comments,-likes,-etc.)-for-accounts-that-have-been-blocked-by-the-authors-of-the-%22actions%22)
+* [PIP 106: Allow restore deleted account](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-106:-Allow-restore-deleted-account)
