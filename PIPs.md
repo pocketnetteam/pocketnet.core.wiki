@@ -12,3 +12,4 @@
 * [PIP 106: Allow restore deleted account](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-106:-Allow-restore-deleted-account)
 * [PIP 107: Increase the time limit for editing content](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-107:-Increase-the-time-limit-for-editing-content)
 * [PIP 108: Extend moderation flag categories](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-108:-Extend-moderation-flag-categories)
+* [PIP 109: Moderation on Barteron, Boost for Barteron offers and Multi‐Contetnt Collections](https://github.com/pocketnetteam/pocketnet.core/wiki/PIP-109:-Moderation-on-Barteron,-Boost-for-Barteron-offers-and-Multi‐Contetnt-Collections)
